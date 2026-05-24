@@ -1,0 +1,24 @@
+Heart Disease EDA Insights
+==============================
+
+Analysis Date: 2026-05-24 12:23:38
+Dataset Shape: (303, 14)
+
+1. Dataset Overview:
+   - Total samples: 303
+   - Features: 14
+   - Missing values: 33
+
+2. Target Distribution:
+   - Target 0: 152 samples (50.2%)
+   - Target 1: 151 samples (49.8%)
+
+3. Missing Values:
+   - ca: 20 missing (6.6%)
+   - thal: 13 missing (4.3%)
+
+4. Top 5 Features Correlated with Target:
+   - ca: 0.087
+   - exang: -0.069
+   - restecg: 0.060
+   - thalach: -0.054
